@@ -32,10 +32,10 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "node init && react-scripts start",
     "json-server": "json-server --watch db.json --port 3001",
-    "start:dev": "concurrently \"npm start\" \"npm run json-server\"",
-    "build": "react-scripts build",
+    "start:dev": "node init && concurrently \"npm start\" \"npm run json-server\"",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
